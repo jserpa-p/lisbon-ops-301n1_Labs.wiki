@@ -33,6 +33,7 @@ Windows Server Specifications:
 
 # Part 5: Topology
 
+https://docs.google.com/document/d/1r2zMkJNPvZ_hOUXjPMHX10TQ7qI7vdcg4enZYnURWYg/edit?usp=sharing
 
 
 
